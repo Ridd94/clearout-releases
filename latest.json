@@ -1,10 +1,11 @@
 {
-  "code": 12,
-  "name": "2.1",
+  "code": 13,
+  "name": "2.2",
   "notes": [
-    "Performance: switch between Performance, Balanced and Battery saver. Balanced always puts your own settings back.",
-    "Junk cleaner: clear apps' temporary files, and find installer files left in Downloads."
+    "Clearout now turns Wireless debugging on when it needs it, and off again after. Turn it on yourself one last time, open the One-tap uninstall tile and tap Test the connection.",
+    "Performance modes work without Wi-Fi. Only the screen's refresh rate still needs it.",
+    "New switch to stop Android forgetting the pairing after a week without use. It's on the One-tap uninstall tile."
   ],
-  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-2.1.apk",
-  "sha256": "531c2e3c591dab359348857b45d11b1627d39e9e0a3e069bde09e068687a69c1"
+  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-2.2.apk",
+  "sha256": "e1fda56acd20c22b8a978c049a27d8a48baa7bacc9f9f0938c10076175757b62"
 }
