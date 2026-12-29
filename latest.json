@@ -1,10 +1,10 @@
 {
-  "code": 15,
-  "name": "2.4",
+  "code": 16,
+  "name": "2.5",
   "notes": [
-    "Performance: change each setting on its own, including animations, refresh rate, screen timeout, always-on display and scanning.",
-    "Your own choices are saved as a preset called Your mix. Balanced still puts everything back."
+    "Updated for the latest Android, with new pairing code written for Clearout.",
+    "Privacy and Licences are now at the bottom of the opening screen."
   ],
-  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-2.4.apk",
-  "sha256": "1731520f3155adee5c6b51ab8fe05435951710081a215c15fb2c33812f246509"
+  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-2.5.apk",
+  "sha256": "23264e9f502df8408eaf2bd7223683e940ba6da79a8cc07a0d12a6ccc534c09a"
 }
