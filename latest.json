@@ -1,11 +1,9 @@
 {
-  "code": 13,
-  "name": "2.2",
+  "code": 14,
+  "name": "2.3",
   "notes": [
-    "Clearout now turns Wireless debugging on when it needs it, and off again after. Turn it on yourself one last time, open the One-tap uninstall tile and tap Test the connection.",
-    "Performance modes work without Wi-Fi. Only the screen's refresh rate still needs it.",
-    "New switch to stop Android forgetting the pairing after a week without use. It's on the One-tap uninstall tile."
+    "Junk cleaner: Select all for installer files. The Delete button stays in view, and long file names show in full."
   ],
-  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-2.2.apk",
-  "sha256": "e1fda56acd20c22b8a978c049a27d8a48baa7bacc9f9f0938c10076175757b62"
+  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-2.3.apk",
+  "sha256": "0682a223c9ab1877da36375ced58e8819f0742ef0c7d9567636debf303640529"
 }
