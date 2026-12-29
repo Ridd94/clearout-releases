@@ -2,4 +2,4 @@
 
 Android app that finds apps you no longer use and uninstalls them together, reviews battery use, and tidies Pixel home screens.
 
-[Download the latest version](https://github.com/Ridd94/clearout-releases/releases/latest/download/Clearout.apk). After that, it updates itself.
+[Download Clearout 1.8](https://github.com/Ridd94/clearout-releases/raw/main/apk/Clearout-1.8.apk). After that, it updates itself.
