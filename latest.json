@@ -1,9 +1,11 @@
 {
-  "code": 10,
-  "name": "1.9",
+  "code": 11,
+  "name": "2.0",
   "notes": [
-    "Home screens: tidying up is much faster. Icons move in one smooth drag and mostly travel just one screen."
+    "New look: Clearout is now SWCC Clearout, in purple and black.",
+    "New opening screen: see how much space you could free, with a tile for every tool.",
+    "Unused games now has its own tile."
   ],
-  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-1.9.apk",
-  "sha256": "57839d358cebbb74ad465b637fbedc522b4c46cc0c5d8fc0ccd44d91c6122ee5"
+  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-2.0.apk",
+  "sha256": "887e448caead308ef5629da71ea6730f942d719f8d3bde13e0fdf5aeaac5c8bc"
 }
