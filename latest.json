@@ -1,9 +1,10 @@
 {
-  "code": 14,
-  "name": "2.3",
+  "code": 15,
+  "name": "2.4",
   "notes": [
-    "Junk cleaner: Select all for installer files. The Delete button stays in view, and long file names show in full."
+    "Performance: change each setting on its own, including animations, refresh rate, screen timeout, always-on display and scanning.",
+    "Your own choices are saved as a preset called Your mix. Balanced still puts everything back."
   ],
-  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-2.3.apk",
-  "sha256": "0682a223c9ab1877da36375ced58e8819f0742ef0c7d9567636debf303640529"
+  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-2.4.apk",
+  "sha256": "1731520f3155adee5c6b51ab8fe05435951710081a215c15fb2c33812f246509"
 }
