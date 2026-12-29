@@ -1,11 +1,10 @@
 {
-  "code": 11,
-  "name": "2.0",
+  "code": 12,
+  "name": "2.1",
   "notes": [
-    "New look: Clearout is now SWCC Clearout, in purple and black.",
-    "New opening screen: see how much space you could free, with a tile for every tool.",
-    "Unused games now has its own tile."
+    "Performance: switch between Performance, Balanced and Battery saver. Balanced always puts your own settings back.",
+    "Junk cleaner: clear apps' temporary files, and find installer files left in Downloads."
   ],
-  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-2.0.apk",
-  "sha256": "887e448caead308ef5629da71ea6730f942d719f8d3bde13e0fdf5aeaac5c8bc"
+  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-2.1.apk",
+  "sha256": "531c2e3c591dab359348857b45d11b1627d39e9e0a3e069bde09e068687a69c1"
 }
