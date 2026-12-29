@@ -1,12 +1,9 @@
 {
-  "code": 9,
-  "name": "1.8",
+  "code": 10,
+  "name": "1.9",
   "notes": [
-    "Home screens: gathers scattered icons onto fewer screens for you. You see the plan first. Pixel phones only for now.",
-    "Updates: Clearout checks for a new version when you open it, and installs it when you tap Update.",
-    "Welcome screen: shows what's new after each update.",
-    "Tools menu: Battery, Home screens and One-tap uninstall are now in one place."
+    "Home screens: tidying up is much faster. Icons move in one smooth drag and mostly travel just one screen."
   ],
-  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-1.8.apk",
-  "sha256": "9ec1503113c52c12e7c328d67447098eaf6091067357108be317d31997360896"
+  "url": "https://raw.githubusercontent.com/Ridd94/clearout-releases/main/apk/Clearout-1.9.apk",
+  "sha256": "57839d358cebbb74ad465b637fbedc522b4c46cc0c5d8fc0ccd44d91c6122ee5"
 }
